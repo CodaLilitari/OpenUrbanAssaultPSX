@@ -1,0 +1,17 @@
+number	name	opponents	area	level	pc_map	pc_title
+0	FRIED_RICH_II	Ghorkov	SMALL	EASY	101	FRIEDRICH II
+1	TWO_SIDES	Ghorkov	SMALL	MEDIUM	102	Two Sides
+2	MERRY_CHRISTMAS	Taerkasten, Ghorkov	SMALL	HARD	106	MERRY CHRISTMAS
+3	FUNERAL_MARCH	Mykonian, Taerkasten, Ghorkov	LARGE	HARD	108	FUNERAL MARCH
+4	ARTIFICAL	Mykonian, Taerkasten, Ghorkov	LARGE	HARD	100	THE ARTIFICIAL
+5	TEMPLAR_KNIGHTS	Mykonian, Taerkasten, Ghorkov	MEDIUM	MEDIUM	110	Templar Knights
+6	ALL_VS_ME	Taerkasten, Ghorkov	LARGE	MEDIUM	113	All VS ME !
+7	FOUR_POWER_TALKS	Mykonian, Taerkasten, Ghorkov	SMALL	MEDIUM	117	FOUR POWER TALKS
+8	AIRFIGHT	Mykonian, Taerkasten, Ghorkov	MEDIUM	MEDIUM	123	AIRFIGHT
+9	UNDER_THE_GUN	Taerkasten	SMALL	HARD	132	UNDER THE GUN
+10	CROSSHILL	Mykonian, Taerkasten, Ghorkov	SMALL	EASY	140	Kreuzberg
+11	FORT_BRAVO	Mykonian, Taerkasten, Ghorkov	LARGE	HARD	143	Fort Bravo
+12	DOGFIGHT	Ghorkov	MEDIUM	EASY	145	Dogfight
+13	CRYBABY	Ghorkov	MEDIUM	EASY	147	CryBaby
+14	THE_RACE	Mykonian, Taerkasten, Ghorkov	MEDIUM	HARD	87	The Race
+15	CROSS_OVER	Mykonian, Taerkasten, Ghorkov	MEDIUM	HARD	89	CROSS OVER

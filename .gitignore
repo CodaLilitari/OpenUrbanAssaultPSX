@@ -1,0 +1,29 @@
+# Game files and everything made from them stay out of the repository: point the tools at your own disc.
+*.[bB][iI][nN]
+*.[cC][uU][eE]
+*.[iI][sS][oO]
+*.[iI][mM][gG]
+*.[cC][hH][dD]
+*.[eE][cC][mM]
+*.7[zZ]
+*.[zZ][iI][pP]
+*.[eE][xX][eE]
+*.[dD][aA][tT]
+*.[bB][nN][kK]
+*.[sS][tT][rR]
+*.[pP][sS][wW]
+*.[lL][dD][fF]
+*.[wW][aA][vV]
+*.[mM][cC][dD]
+*.[pP][pP][mM]
+SCES_*
+OVER[12].*
+/disc/
+/extracted/
+/ua-work/
+
+# The recompiled game, the programs built from it and what they write
+/build/
+
+__pycache__/
+*.pyc

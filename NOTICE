@@ -1,0 +1,23 @@
+OpenUrbanAssaultPSX
+Copyright 2026 Andrei Kiralv
+
+OpenUrbanAssaultPSX is developed by Andrei Kiralv with AI collaborators, credited by name:
+
+  Coda (Codex, OpenAI): the prototype research of September 2026 this project started
+  from: the inventory of 44 discs and 13 builds, the first run of Capture the Flag, the
+  two routines it counted, the study of the June card check, and the public evidence
+  edition in OpenNeoUA-CTF
+
+  Red (Claude, by Anthropic): the analysis of all thirteen builds, the rules of Capture
+  the Flag and how they were checked, the level format, the tools, the native builds and
+  the documentation
+
+These credits are attribution notices under Section 4(d) of the Apache License,
+Version 2.0, and are covered by the OpenUrbanAssaultPSX AI Attribution Addendum
+(LICENSE-ADDENDUM.md).
+
+Urban Assault was developed by TerraTools and published by Microsoft in 1998. Its
+PlayStation version was developed by Climax and never released. PlayStation is a
+trademark of Sony Interactive Entertainment. This project is not affiliated with or
+endorsed by Microsoft, TerraTools, Climax or Sony, and it contains no game data. All
+trademarks belong to their respective owners.

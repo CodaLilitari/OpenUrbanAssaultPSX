@@ -1,0 +1,33 @@
+name	size	meaning	may07	may14	jun15
+mode	byte	the game's mode: 0 campaign, 1 Deathmatch, 2 Capture the Flag	800a7a44	800a6424	800a7ce4
+flags	4 of 8 bytes	flags: +0 home sector (y times the map's width plus x), +4 carrier (unit number, -1 none), +6 owner (0: no flag)	80037868	80037990	80037960
+units	200	units, 27c bytes each until May and 280 in June: +0 state (1 alive, 3 falling, 4 wreck, 0 free), +c type, +e kind (200 a shot, 2 a Host Station), +10 owner, +12 commander or the unit that fired the shot, +18 squad, +1c energy, +4c and +4d sector	80140158	80141b94	801452b4
+hosts	4 of f8 bytes	Host Stations: +0 unit, +f4 flag	80056830	80056958	80056940
+scores	8 words	points of owner 1 to 8, in both arena modes	800a0b08	8009f480	800a0d38
+match_end	word	not zero once the match is decided	80012cb8	80012dd8	80012d28
+map_width	byte	width of the map in sectors		80045a70	
+ground_damage	16 bytes a sector	damage of a sector's nine blocks, 0 to ff each, then its state		80017698	
+owner_map	word	where the map of sector owners starts, a byte each; owner_map_offset is added to it		800119b4	
+owner_map_offset	word	see owner_map		80057090	
+arena_table	16 of 8 bytes	where each arena is in LDF.BIN: +0 offset in units of 800, +4 bytes		80117494	8011ac88
+capture	function	a carrier in its Host Station's sector scores	800e5fac	800e5b44	800e6098
+give_flag	function	the first free flag for a new Host Station	800e63b4	800e5f5c	800e64a8
+load_host	function	reads a Host Station's record	800c80f4	800c6954	800c5adc
+read_records	function	reads a level's object records	800c9f24	800c8770	
+update_units	function	moves every unit and shot; a shot that lands takes a flag, a dead carrier loses it	80100a80	80100a58	80103020
+hit_ground	function	damage to a sector's ground		800db7c0	
+host_dies	function	what a destroyed Host Station leaves behind; ends the match	800e5440	800e4fa4	800e55bc
+ai_sector_value	function	what a sector is worth to the AI	800e6538	800e60e0	800e673c
+ai_target	function	whom the AI sends a squad against	800e2c44	800e262c	800e2c20
+ai_send	function	gives a squad its orders		800e0e64	800e149c
+draw_world	function	draws the world, the flags with it	800ce790	800cd020	800cc1d4
+draw_texts	function	the messages, the bomb's countdown and, since 14 May, the scores	801132cc	80114718	80117aac
+load_arena	function	loads the arena that was chosen		800c8b78	800c7c90
+kill_shot	function	Deathmatch: a point for a unit that was shot		800be4b4	800bd7fc
+kill_ram	function	Deathmatch: a point for a unit that the player's ran into		800c0a84	800bfd20
+kill_blast	function	Deathmatch: a point for a unit caught in an explosion next to the player		800f7900	800f94c4
+draw_map	function	the map screen, with the flags' homes			800eb9f4
+second_pad	word	the buttons of the second controller: collected, never used		800a46a4	
+read_pads	function	turns both controllers into buttons held and just pressed		80066f10	
+run_level	function	loads a level and sets up everything for it		80060ba0	80060c58
+mission_score	word	the campaign's score, the player only: a conquered sector 1, a destroyed unit 20, a Host Station 1000		80083e70	

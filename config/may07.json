@@ -1,0 +1,7 @@
+{
+  "overlay_hooks": {
+    "over1": {
+      "0x800c9f24": "ua_objects_load"
+    }
+  }
+}

@@ -39,7 +39,7 @@ Mark guesses as guesses. When something turns out wrong, correct the page rather
 
 - Python 3.10 or newer with nothing but the standard library. C11 in `src/`, against psyq-recomp's runtime.
 - Tools that read game files never write to them, and refuse to put files of the game into this repository.
-- `python -B -m unittest discover tests` needs no disc and must pass. With a disc, `tools/check_runs.py` repeats the recorded runs.
+- `python -B -m unittest discover tests` needs no disc and must pass; GitHub runs it on Linux and Windows after every push. With a disc, `tools/check_runs.py` repeats the recorded runs.
 
 ## Credits
 

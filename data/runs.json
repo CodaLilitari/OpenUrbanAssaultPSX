@@ -1,0 +1,35 @@
+{
+  "runs": [
+    {
+      "name": "may14-ctf",
+      "build": "may14",
+      "input": "runs/may14-ctf.txt",
+      "frames": 26200,
+      "options": {
+        "thief": "safe"
+      },
+      "log": "runs/may14-ctf.log",
+      "shows": "A Ghorkov unit takes the player's flag and, kept alive, brings it home for a point"
+    },
+    {
+      "name": "may14-deathmatch",
+      "build": "may14",
+      "input": "runs/may14-deathmatch.txt",
+      "frames": 24200,
+      "options": {},
+      "log": "runs/may14-deathmatch.log",
+      "shows": "The player's Host Station shoots down eleven Ghorkov units, a point each, and the match goes on"
+    },
+    {
+      "name": "may07-ctf",
+      "build": "may07",
+      "input": "runs/may07-ctf.txt",
+      "frames": 25000,
+      "options": {
+        "ctf": "on"
+      },
+      "log": "runs/may07-ctf.log",
+      "shows": "The mode that the build switches off, switched on again: a flag is taken and goes home"
+    }
+  ]
+}

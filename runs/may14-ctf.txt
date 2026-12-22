@@ -1,0 +1,12 @@
+# 14 May 1999, from power-on: skip the films, leave the memory card warning, New Game, Capture the
+# Flag, the first arena, a Ghorkov opponent on Easy, and skip the briefing film.
+3500 start
+4500 cross
+4750 cross
+5200 cross
+5320 cross
+5450 down
+5510 down
+5570 cross
+5700 cross
+6400 start

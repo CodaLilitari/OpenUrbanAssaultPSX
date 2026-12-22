@@ -1,0 +1,69 @@
+1 mode 0
+1 match open
+7865 ASSISTED: Capture the Flag switched on
+7866 mode 2
+7868 flag of owner 1, home 249, carried by nobody
+7868 flag of owner 4, home 125, carried by nobody
+7868 flag of owner 6, home 95, carried by nobody
+7868 score of owner 1: 0
+7868 score of owner 4: 0
+7868 score of owner 6: 0
+8100 alive: owner 1 24 owner 4 30 owner 6 55
+8400 alive: owner 1 25 owner 4 29 owner 6 55
+8700 alive: owner 1 24 owner 4 29 owner 6 55
+9000 alive: owner 1 23 owner 4 29 owner 6 55
+9300 alive: owner 1 23 owner 4 29 owner 6 55
+9600 alive: owner 1 23 owner 4 29 owner 6 55
+9900 alive: owner 1 23 owner 4 29 owner 6 55
+10200 alive: owner 1 23 owner 4 29 owner 6 55
+10500 alive: owner 1 23 owner 4 29 owner 6 55
+10800 alive: owner 1 24 owner 4 29 owner 6 55
+11100 alive: owner 1 23 owner 4 29 owner 6 55
+11400 alive: owner 1 24 owner 4 29 owner 6 55
+11700 alive: owner 1 22 owner 4 29 owner 6 55
+12000 alive: owner 1 22 owner 4 29 owner 6 55
+12300 alive: owner 1 23 owner 4 29 owner 6 55
+12600 alive: owner 1 22 owner 4 29 owner 6 55
+12900 alive: owner 1 22 owner 4 29 owner 6 55
+13200 alive: owner 1 22 owner 4 29 owner 6 54
+13500 alive: owner 1 22 owner 4 29 owner 6 54
+13800 alive: owner 1 24 owner 4 29 owner 6 54
+14100 alive: owner 1 23 owner 4 29 owner 6 53
+14400 alive: owner 1 24 owner 4 29 owner 6 53
+14700 alive: owner 1 23 owner 4 29 owner 6 53
+15000 alive: owner 1 22 owner 4 29 owner 6 53
+15300 alive: owner 1 22 owner 4 29 owner 6 53
+15600 alive: owner 1 22 owner 4 29 owner 6 54
+15900 alive: owner 1 24 owner 4 29 owner 6 53
+16200 alive: owner 1 23 owner 4 29 owner 6 52
+16500 alive: owner 1 23 owner 4 29 owner 6 52
+16800 alive: owner 1 27 owner 4 28 owner 6 50
+17100 alive: owner 1 21 owner 4 30 owner 6 48
+17400 alive: owner 1 23 owner 4 28 owner 6 49
+17700 alive: owner 1 23 owner 4 27 owner 6 53
+18000 alive: owner 1 21 owner 4 29 owner 6 49
+18300 alive: owner 1 22 owner 4 30 owner 6 51
+18600 alive: owner 1 22 owner 4 31 owner 6 50
+18900 alive: owner 1 25 owner 4 29 owner 6 56
+19200 alive: owner 1 23 owner 4 32 owner 6 51
+19500 alive: owner 1 20 owner 4 32 owner 6 50
+19800 alive: owner 1 21 owner 4 30 owner 6 54
+20100 alive: owner 1 18 owner 4 31 owner 6 50
+20400 alive: owner 1 18 owner 4 32 owner 6 51
+20700 alive: owner 1 20 owner 4 36 owner 6 51
+21000 alive: owner 1 18 owner 4 39 owner 6 53
+21300 alive: owner 1 16 owner 4 38 owner 6 47
+21600 alive: owner 1 16 owner 4 44 owner 6 47
+21900 alive: owner 1 18 owner 4 48 owner 6 48
+22018 flag of owner 1, home 249, carried by unit 81 (owner 6, type 22, state 1, energy 7955, sector 9,12)
+22200 alive: owner 1 20 owner 4 38 owner 6 49
+22500 alive: owner 1 16 owner 4 43 owner 6 52
+22800 alive: owner 1 18 owner 4 37 owner 6 52
+23100 alive: owner 1 17 owner 4 37 owner 6 55
+23400 alive: owner 1 17 owner 4 35 owner 6 55
+23700 alive: owner 1 17 owner 4 34 owner 6 58
+24000 alive: owner 1 17 owner 4 34 owner 6 60
+24300 alive: owner 1 20 owner 4 35 owner 6 60
+24600 alive: owner 1 19 owner 4 34 owner 6 60
+24900 alive: owner 1 15 owner 4 34 owner 6 60
+24941 flag of owner 1, home 249, carried by nobody

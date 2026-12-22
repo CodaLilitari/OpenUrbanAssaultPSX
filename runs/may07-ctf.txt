@@ -1,0 +1,14 @@
+# 7 May 1999, from power-on: skip the films, New Game, Capture the Flag, the first map, skip the
+# briefing. That build switches the mode off again on the way in: --option ctf=on puts it back.
+3500 start
+4500 cross
+4750 cross
+4960 down
+5020 down
+5100 cross
+5400 cross
+5700 cross
+6200 cross
+6500 start
+6800 cross
+7100 start

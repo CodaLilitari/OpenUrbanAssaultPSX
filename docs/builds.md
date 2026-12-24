@@ -66,6 +66,6 @@ Until `may27` the discs call themselves `SLUS_005.05` (application identifier in
 
 ## The memory card of 1.05
 
-The last build starts with a check of its own: it reads a memory card, and stays on a blue screen unless it finds certain data there. Coda [found this out](https://github.com/CodaLilitari/OpenNeoUA-CTF/blob/main/docs/psx-prototypes/PUBLIC_EVIDENCE.md#e5-june-startup-investigation) in August 2026. It was most likely meant for the testers' own cards (a guess).
+The last build starts with a check of its own: it reads a memory card, and stays on a red screen unless it finds certain data there. The screen is blue only while it looks (read; `jun15:8007d3e0` sets the colour). Coda [found this out](https://github.com/CodaLilitari/OpenNeoUA-CTF/blob/main/docs/psx-prototypes/PUBLIC_EVIDENCE.md#e5-june-startup-investigation) in August 2026. It was most likely meant for the testers' own cards (a guess).
 
-This repository says that the check is there and leaves it at that. `jun15` builds and runs up to the blue screen. What the documentation says about it was read from its program and its files.
+This repository says that the check is there and leaves it at that. `jun15` builds and runs up to that check. What the documentation says about it was read from its program and its files.

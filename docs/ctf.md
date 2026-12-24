@@ -45,8 +45,8 @@ Seen in the recorded run: a Ghorkov squad flies to the player's flag, takes it w
 
 | Build | |
 |---|---|
-| `dec18`, `feb17` | "Capture the Flag" can be chosen in the menu. In the game there is no trace of it |
-| `mar11`, `mar12`, `mar31` | The menu goes on to a setup screen with a map, its opponents, its size and how hard it is. The maps are called `MAP_ONE` to `MAP_FOUR`. In the game there is still nothing |
+| `dec18`, `feb17` | "Capture the Flag" can be chosen in the menu, and leads to the map of the campaign (seen: `dec18`, frame 1900 with Start at 900, Cross at 1100, Down at 1500 and 1570, Cross at 1640). In the game there is no trace of it |
+| `mar11`, `mar12`, `mar31` | The menu goes on to a setup screen with a map, its opponents, its size and how hard it is. The maps are called `MAP_ONE` to `MAP_FOUR`, but the first one reads "MAP ONEMAP TWOMAP", and its opponents are all five other factions, the Sulgogars and the Black Sect among them. Starting the match leads to the briefing of the campaign mission Drak (seen in all three: frames 5400 and 7600 with Start at 3500, Cross at 4500 and 4750, Down at 5050 and 5110, Cross at 5200, 5500 and 5800, Start at 6400 and 6800). In the game there is still nothing |
 | `may07` | The rules are there, and with them the programmers' own messages, which no other build has: `Race %i has flag %i`, `Attack flag carrier`, `Flag captured`, `User has flag`, `Other has flag %i, %i`, `Removing flag`. But the mode is set back to the campaign on the way into the level, so nobody can play it. The points are counted, but no score is on the screen, and a tenth point ends nothing |
 | `may14` | Playable from the menu, with the sixteen maps, scores on the screen and an end. Whatever arena you choose, the first one is loaded (`80060ba0` asks `800c8b78` for number 0) |
 | `may18`, `may20`, `may27`, `jun07`, `jun07a` | The same |

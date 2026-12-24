@@ -4,21 +4,23 @@
 
 [data/builds.json](../data/builds.json) has the hashes and load addresses of each build. `python -B tools/ua_disc.py identify disc.cue` tells which one a disc is.
 
-| Name | Date | Label on the disc | Discs | Files | How far the native build was taken |
+| Name | Made | Label on the disc | Discs | Files | How far the native build was taken |
 |---|---|---|---:|---:|---|
-| `dec18` | 1998-12-18 | none | 1 | 131 | Into the first mission |
-| `feb17` | 1999-02-17 | Milestone 6.5 | 2 | 222 | Into the first mission |
-| `mar11` | 1999-03-11 | Test Build | 1 | 241 | Menus and films. It stops while loading the first mission: the game follows a pointer it never set right (`800bcef8`). The build of the next day does not |
-| `mar12` | 1999-03-12 | Milestone 7 | 2 | 241 | Into the first mission |
-| `mar31` | 1999-03-31 | Milestone 8 | 3 | 161 | Into the first mission |
-| `may07` | 1999-05-07 | Pre-Alpha | 4 | 171 | A match of Capture the Flag, with the mode switched on again |
-| `may14` | 1999-05-14 | none | 6 | 174 | Matches of both arena modes; every rule of Capture the Flag |
-| `may18` | 1999-05-18 | 1.01 Alpha Update 1 | 2 | 175 | A match of Capture the Flag |
-| `may20` | 1999-05-20 | 1.02 | 5 | 175 | A match of Capture the Flag |
-| `may27` | 1999-05-27 | 1.03 | 6 | 163 | A match of Capture the Flag |
-| `jun07` | 1999-06-07 | 1.04 | 5 | 171 | A match of Capture the Flag |
-| `jun07a` | 1999-06-07 | 1.04A | 1 | 171 | A match of Capture the Flag |
-| `jun15` | 1999-06-15 | 1.05 | 6 | 172 | Up to its [check of the memory card](#the-memory-card-of-105) |
+| `dec18` | 1998-12-18 15:50:53 | none | 1 | 131 | Into the first mission |
+| `feb17` | 1999-02-17 14:12:24 | Milestone 6.5 | 2 | 222 | Into the first mission |
+| `mar11` | 1999-03-11 15:43:46 | Test Build | 1 | 241 | Menus and films. It stops while loading the first mission: the game follows a pointer it never set right (`800bcef8`). The build of the next day does not |
+| `mar12` | 1999-03-12 12:06:34 | Milestone 7 | 2 | 241 | Into the first mission |
+| `mar31` | 1999-03-31 20:15:51 | Milestone 8 | 3 | 161 | Into the first mission |
+| `may07` | 1999-05-07 15:40:43 | Pre-Alpha | 4 | 171 | A match of Capture the Flag, with the mode switched on again |
+| `may14` | 1999-05-14 14:03:47 | none | 6 | 174 | Matches of both arena modes; every rule of Capture the Flag |
+| `may18` | 1999-05-18 18:17:29 | 1.01 Alpha Update 1 | 2 | 175 | A match of Capture the Flag |
+| `may20` | 1999-05-20 16:13:29 | 1.02 | 5 | 175 | A match of Capture the Flag |
+| `may27` | 1999-05-27 15:27:30 | 1.03 | 6 | 163 | A match of Capture the Flag |
+| `jun07` | 1999-06-07 14:00:23 | 1.04 | 5 | 171 | A match of Capture the Flag |
+| `jun07a` | 1999-06-08 10:14:38 | 1.04A | 1 | 171 | A match of Capture the Flag |
+| `jun15` | 1999-06-16 14:46:09 | 1.05 | 6 | 172 | Up to its [check of the memory card](#the-memory-card-of-105) |
+
+"Made" is the time in the disc's volume descriptor (sector 16); every file on the disc has the same one. It was read from the disc without a letter of each date, and from disc C of 7 June for `jun07a`. Two of the discs are younger than the dates they are catalogued under: `jun07a` was made on 8 June and `jun15` on 16 June.
 
 ## What is in them
 
@@ -28,8 +30,8 @@ What came when, by the words and files a build has:
 
 | | First in |
 |---|---|
-| Menu with Campaign, Deathmatch and Capture the Flag; loading, saving and autosave; controller set-ups, vibration and calibration | `dec18` |
-| Five languages to choose from; mission briefings; the adviser ("ANALYSIS RESULT"); pause menu with music and effects volume | `feb17` |
+| Menu with Campaign, Deathmatch and Capture the Flag; pause menu with music and effects volume; loading, saving and autosave; controller set-ups, vibration and calibration | `dec18` |
+| Five languages to choose from; mission briefings; the adviser ("ANALYSIS RESULT"); the first film (`LOSE160F.STR`) | `feb17` |
 | Films: an opening, six that run before missions and matches, an ending; setup screen for the arenas; the bomb's countdown on the screen | `mar11` |
 | Rules of Capture the Flag | `may07` |
 | Climax's logo; the sixteen arenas; scores on the screen; "You Are Victorious"; "Insert Pad" | `may14` |
@@ -37,6 +39,30 @@ What came when, by the words and files a build has:
 | Arenas load their own maps; flags on the map screen; the check of the memory card | `jun15` |
 
 What the modes do in each build is on [the page about Capture the Flag](ctf.md#how-it-grew).
+
+### From build to build
+
+Found by comparing the files of each build with those of the one before (by hash) and the texts in its programs.
+
+| | Compared with the build before |
+|---|---|
+| `dec18` | Only the first terrain set has graphics (`GFX/SET1GFX.BIN`), and there is one track of music. Save games are titled "URBAN INSULT TEST SAVE" |
+| `feb17` | 139 files new, 125 of them for the briefings. Save games are titled "URBAN ASSAULT TEST SAVE" from here on |
+| `mar11` | The other five terrain sets, the multiplayer maps, nine films. The briefings lose their line breaks, so words run together ("Special ProjectsBOTTOM LINE") |
+| `mar12` | Only the programs, their texts and the films differ. `SCRIPTS.BIN` moves to `LDF`, unchanged |
+| `mar31` | The line breaks are right. Briefings name places and units on the map and show a model of them. The films take half the space, with the same pictures in the same size |
+| `may07` | The menu texts are in one file for each language (`LANGS`) |
+| `may14` | Climax's logo (`CLIMLOGO.STR`), five tracks of music instead of one |
+| `may18` | A second picture for the debriefing (`DEBRIEF1.RAW`) |
+| `may20` | 18 files differ: the programs, their texts, and the graphics of terrain and units |
+| `may27` | The menus' graphics and texts are packed into `JOIN/FE.DAT`. `TEST1.STR` is a second version of Climax's logo that glows at the end; no other build has it |
+| `jun07` | A product code of its own ([below](#borrowed-product-codes)) |
+| `jun07a` | Only the programs and their texts differ, six files |
+| `jun15` | A new model (`V56B.PW3`), and messages for the programmers such as "GAME ERROR: F2 Barrel Overflow" |
+
+### Borrowed product codes
+
+Until `may27` the discs call themselves `SLUS_005.05` (application identifier in sector 16), and save games are named after `SLES-01208` (in `PSX.EXE`). Both codes belong to *San Francisco Rush: Extreme Racing*, which Climax had brought to the PlayStation the year before ([American version](https://psxdatacenter.com/games/U/S/SLUS-00505.html), [European version](https://psxdatacenter.com/games/P/S/SLES-01208.html)). From `jun07` on both are `SCES-01963`.
 
 ## The memory card of 1.05
 

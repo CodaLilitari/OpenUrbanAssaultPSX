@@ -1,0 +1,34 @@
+# 14 May 1999, from power-on: into the first arena like may14-ctf.txt. Then create a Wasp, step
+# into it and land beside the player's own flag. In frame 10245 the flag stands at the left,
+# below the Host Station.
+3500 start
+4500 cross
+4750 cross
+5200 cross
+5320 cross
+5450 down
+5510 down
+5570 cross
+5700 cross
+6400 start
+7460 l1 4
+7494 cross 4
+7518 down 4
+7542 cross 4
+7606 down 4
+7622 down 4
+7638 down 4
+7654 down 4
+7670 down 4
+7686 cross 4
+7840 triangle 4
+7884 l1 4
+7908 right 4
+7932 cross 4
+7966 cross 4
+8090 l1 4
+8124 cross 4
+8248 cross 6
+8274 triangle 4
+8286 left 25
+10225 right 10

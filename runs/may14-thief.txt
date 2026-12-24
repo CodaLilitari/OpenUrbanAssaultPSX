@@ -1,0 +1,14 @@
+# 14 May 1999, from power-on: like may14-ctf.txt, but nothing protects the thief. A Ghorkov unit
+# takes the player's flag in frame 24175. The Host Station then turns to the right, and in frame
+# 24299 the thief comes down past it, shot, with the flag still on it.
+3500 start
+4500 cross
+4750 cross
+5200 cross
+5320 cross
+5450 down
+5510 down
+5570 cross
+5700 cross
+6400 start
+24175 right 27

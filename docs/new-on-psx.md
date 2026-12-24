@@ -16,14 +16,26 @@ All three are now in [OpenNeoUA-CTF](https://github.com/CodaLilitari/OpenNeoUA-C
 - **Controllers.** Eight button layouts to choose from (since `mar11`), vibration (`800baa18` is what is sent to the motors), and a calibration for analogue sticks, manual or automatic.
 - **Memory card.** Load, save, autosave and format, with a warning when there is no card.
 - **Five languages** at the start: English, Italian, Spanish, German, French.
-- **Films** for the opening, before missions and arena matches, and for winning and losing. The first film reads "Psygnosis presents", so Psygnosis was going to publish it.
+- **Menu pictures.** Eight rendered scenes that the PC game does not have: four in the builds up to March, four new ones from May on (`SCREENS/BDROP1.RAW` to `BDROP4.RAW`, later inside `MERGE/GAME.DAT` and `JOIN/FE.DAT`). [OpenNeoUA-CTF](https://github.com/CodaLilitari/OpenNeoUA-CTF) can show them: `tools/ua_assets.py menus` takes them from your own discs.
+- **A flag** on a pole, nine faces, for Capture the Flag. It is in `UNIT.BIN` since `may14`, the first build in which the mode can be played.
+- **The alarm.** Of 59 sound effects one is new: a rising siren of half a second, where the PC beeps (`ALARM`).
+- **Logos.** Psygnosis and Climax have a film each. The first one reads "Psygnosis presents", so Psygnosis was going to publish the game. The opening still shows the PC game's logos, Microsoft and TerraTools.
 - **Loading** shows "Host Station Systems Initialising" and three rising bars. Before March it was a turning CD.
 
 ## The same as on the PC
 
-- **Units.** `LISTS/VEHICLE.TXT` has 53 names. Fifty of them are in the PC game's own texts, and the other three are spellings of Host Stations and of the 5PO. Nothing hints at a vehicle that only the PlayStation has.
+- **Units.** `LISTS/VEHICLE.TXT` has 53 names. Fifty of them are in the PC game's own texts, and the other three are spellings of Host Stations and of the 5PO. Their models are the PC's as well. Of the 89 different ones in `jun15`, 45 have at least four fifths of their points at the same places as a model of the PC game, most of them moved as a whole, and 17 more at least half of them: tanks and jets were reworked more. Weapons and effects are new shapes for old things. The build of June has the Resistance's Host Station a second time with a finer underside (`V56B.PW3`).
 - **Maps.** From March on the discs hold all 98 levels of the PC game, 44 for one player and 54 for several, each the same in every sector, and no other level ([how this was compared](formats.md#every-level-of-the-pc-game)). The two builds before that have the 44. The campaign's map names 42 missions, three of them for training; the other two are most likely the PC's `demo` and `DEBUG`.
+- **Music.** The PC game's five tracks. Until 7 May there is only the first.
+- **Voices.** 62 lines each in English, French and German, and 31 more in `UABANKV1.BNK`. They are the PC's recordings, cut shorter and most of them sped up without changing the pitch. A few are put together from two recordings, and one German line is still the English one.
+- **Films.** The opening, the five films about the other factions, winning and losing are the PC's. A sixth film, `INT6DONE.STR`, is the first 26 seconds of the one about the Mykonians.
 - **Factions, sectors, power stations, key sectors, beam gates, tech upgrades and the Stoudson Bomb** with its countdown. The level format holds the same things as the PC's ([formats.md](formats.md)).
+
+Music, voices, effects and films were compared by their sound and their pictures, models by their points.
+
+## Left over from another game
+
+`BANKS/GAMESND.BNK` is on every disc. Its 29 sounds are those of a racing game, with names like `CARSTART`, `SKID1`, `CONES`, `CHECK`, `START` and `RUSH`. Together with the [borrowed product codes](builds.md#borrowed-product-codes) it is most likely from *San Francisco Rush*. `dec18` still uses it: the bank is loaded with the first mission (seen: its list is at `dec18:80046138` in frame 2101), and the build has no other effects. Later programs do not name it any more.
 
 ## Not there
 

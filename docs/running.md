@@ -56,6 +56,8 @@ They work with `may07`, `may14` and `jun15`, whose addresses are known.
 |---|---|---|
 | [may14-ctf](../runs/may14-ctf.txt) | 14 May | A Ghorkov unit takes the player's flag in frame 24175. With `thief=safe` it brings it home in frame 26139 |
 | [may14-deathmatch](../runs/may14-deathmatch.txt) | 14 May | The player's Host Station defends itself. Eleven points by frame 24165, and no end |
+| [may14-flag](../runs/may14-flag.txt) | 14 May | The player lands a Wasp beside the own flag ([frame 10245](screenshots/may14-flag.png)) |
+| [may14-thief](../runs/may14-thief.txt) | 14 May | Like may14-ctf, but nothing protects the thief. It is shot down ([frame 24299](screenshots/may14-thief.png)), and the flag is home again in frame 24381 |
 | [may07-ctf](../runs/may07-ctf.txt) | 7 May | With `ctf=on`: a flag is taken in frame 22018 and home again in frame 24941 |
 
 `python -B tools/check_runs.py may14.cue may07.cue` repeats them and compares what `watch` writes with the logs next to them.

@@ -46,19 +46,19 @@ Found by comparing the files of each build with those of the one before (by hash
 
 | | Compared with the build before |
 |---|---|
-| `dec18` | Only the first terrain set has graphics (`GFX/SET1GFX.BIN`), and there is one track of music. Save games are titled "URBAN INSULT TEST SAVE" |
+| `dec18` | Only the first terrain set has graphics (`GFX/SET1GFX.BIN`), and there is one track of music. The sound effects are [another game's](new-on-psx.md#left-over-from-another-game). Save games are titled "URBAN INSULT TEST SAVE" |
 | `feb17` | 139 files new, 125 of them for the briefings. Save games are titled "URBAN ASSAULT TEST SAVE" from here on |
 | `mar11` | The other five terrain sets, the multiplayer maps, nine films. The briefings lose their line breaks, so words run together ("Special ProjectsBOTTOM LINE") |
 | `mar12` | Only the programs, their texts and the films differ. `SCRIPTS.BIN` moves to `LDF`, unchanged |
 | `mar31` | The line breaks are right. Briefings name places and units on the map and show a model of them. The films take half the space, with the same pictures in the same size |
-| `may07` | The menu texts are in one file for each language (`LANGS`) |
-| `may14` | Climax's logo (`CLIMLOGO.STR`), five tracks of music instead of one |
+| `may07` | Four new menu pictures. The menu texts are in one file for each language (`LANGS`) |
+| `may14` | Climax's logo (`CLIMLOGO.STR`), five tracks of music instead of one, the model of the flag |
 | `may18` | A second picture for the debriefing (`DEBRIEF1.RAW`) |
 | `may20` | 18 files differ: the programs, their texts, and the graphics of terrain and units |
-| `may27` | The menus' graphics and texts are packed into `JOIN/FE.DAT`. `TEST1.STR` is a second version of Climax's logo that glows at the end; no other build has it |
+| `may27` | Most models have fewer faces. The menus' graphics and texts are packed into `JOIN/FE.DAT`. `TEST1.STR` is a second version of Climax's logo that glows at the end; no other build has it |
 | `jun07` | A product code of its own ([below](#borrowed-product-codes)) |
 | `jun07a` | Only the programs and their texts differ, six files |
-| `jun15` | A new model (`V56B.PW3`), and messages for the programmers such as "GAME ERROR: F2 Barrel Overflow" |
+| `jun15` | A finer copy of the Resistance's Host Station (`V56B.PW3`), and messages for the programmers such as "GAME ERROR: F2 Barrel Overflow" |
 
 ### Borrowed product codes
 

@@ -21,6 +21,24 @@
       "shows": "The player's Host Station shoots down eleven Ghorkov units, a point each, and the match goes on"
     },
     {
+      "name": "may14-flag",
+      "build": "may14",
+      "input": "runs/may14-flag.txt",
+      "frames": 10300,
+      "options": {},
+      "log": "runs/may14-flag.log",
+      "shows": "The player lands a Wasp beside the own flag"
+    },
+    {
+      "name": "may14-thief",
+      "build": "may14",
+      "input": "runs/may14-thief.txt",
+      "frames": 24900,
+      "options": {},
+      "log": "runs/may14-thief.log",
+      "shows": "A Ghorkov unit takes the player's flag and is shot down, and the flag is home again"
+    },
+    {
       "name": "may07-ctf",
       "build": "may07",
       "input": "runs/may07-ctf.txt",

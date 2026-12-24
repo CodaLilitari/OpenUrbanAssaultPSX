@@ -52,6 +52,38 @@ From `mar11` on it finds all 98, and all four maps of each are the same in every
 
 Four entries of eight bytes at `may14:80037990` ([data/symbols.tsv](../data/symbols.tsv) has the other builds): the home sector's number in four bytes, the carrier's unit number in two (`ffff` for nobody), the owner in one (0 for an unused entry). A unit has `27c` bytes until May and `280` in June.
 
+## Pictures
+
+`tools/ua_assets.py pictures` turns both kinds into PNG files.
+
+**256 colors** (`.RAW`, and inside `MERGE/*.DAT`, `JOIN/*.DAT` and `BRIEF1/MAPS.BIN`). The header begins with `mhwanh`. Width, height and the number of colors are at `8`, `a` and `c`, two bytes each with the high byte first. The colors are at `20`, three bytes each, and the pixels at `320`, a byte each. Full screens are 512 by 240 points for a 4:3 picture, and 512 by 256 in the copies for European televisions (`*PAL.RAW`).
+
+**16 colors** (`.GFX`). Eight empty bytes, sixteen colors of two bytes in the console's own format, and from `28` on the pixels, two in a byte, the left one in the low half. The file does not say how wide it is: 128 points if it is `2028` bytes long, otherwise 256. `BOSS.GFX` and `RECON5A.GFX` fit neither.
+
+## Sounds: `BANKS/*.BNK`
+
+`BANK`, the number of sounds in four bytes, then 16 bytes for each: the name, padded to eight, where it starts and how long it is. Places count from the end of this list. The sounds are the console's ADPCM without a header of their own. All of them run at 8000 samples a second: that is where they match the PC game's recordings. `tools/ua_assets.py sounds` makes WAV files.
+
+Music is ordinary CD audio, track 2 and, since `may14`, tracks 2 to 6.
+
+## Models: `UNITMODL/UNIT.BIN` and `.PW3`
+
+`UNIT.BIN` has one model after the other, each at the start of a CD sector; a `.PW3` is a single one. `tools/ua_assets.py models` writes them as OBJ files, without textures.
+
+| Offset | |
+|---|---|
+| `0` | 3 |
+| `38`, `3c` | number of points and of faces, four bytes each |
+| `40`, `44` | where the points and the faces start |
+| `50` | the points: x, y and z in four bytes each, the lower two of them behind the point. Z is up |
+| after that | the faces, `1a` bytes each: four bytes not looked at, four point numbers of two bytes (for a triangle the last one is the third again, or none), four pairs of texture coordinates, the texture in two bytes, four bytes not looked at |
+
+The oldest build has a file for each model, `.PSW`, and `.PV2` and `.PSV` exist too. Those were not read.
+
+## Films: `STR/*.STR`
+
+Sony's usual format, 320 by 160 points, 15 pictures a second, with stereo sound. ffmpeg plays them if they are copied from the disc with whole sectors of 2352 bytes.
+
 ## Not looked at yet
 
-`UNITMODL` and `TEST_ART` (models), `SETS` (terrain), `GFX`, `MENU` and `SCREENS` (pictures), `BANKS` (sound), `STR` (films, Sony's usual format), `MISSBRF1` and `MISSBRF2` (briefings), `LDF/SCRIPTS.BIN`, `MERGE` and `JOIN` (containers).
+`TEST_ART` and `SETS` (terrain), `MISSBRF1` and `MISSBRF2` apart from their pictures (briefings), `LDF/SCRIPTS.BIN`, and what else `MERGE` and `JOIN` contain.

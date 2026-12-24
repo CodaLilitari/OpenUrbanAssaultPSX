@@ -6,7 +6,7 @@ Microsoft published *Urban Assault* for Windows in 1998. Climax spent the follow
 
 <p align="center">
   <img src="docs/screenshots/may14-modes.png" width="360" alt="The mode menu of 14 May 1999 with Capture the Flag chosen">
-  <img src="docs/screenshots/may14-flag.png" width="360" alt="The Resistance's flag beside the Host Station, both scores at zero">
+  <img src="docs/screenshots/may14-flag.png" width="360" alt="The Resistance's flag at home, seen from a Wasp, both scores at zero">
 </p>
 
 ## What it has answered so far
@@ -35,6 +35,7 @@ The first build takes a minute or two. Keys, options and running without a windo
 | `tools/build.py` | turns a disc into a native program and starts it |
 | `tools/witness.py` | asks the running game about each rule of Capture the Flag |
 | `tools/ua_levels.py` | reads the arenas, and compares every level with your PC game |
+| `tools/ua_assets.py` | copies pictures, sounds and models from a disc, and puts the menu pictures into [OpenNeoUA-CTF](https://github.com/CodaLilitari/OpenNeoUA-CTF) |
 | `tools/check_runs.py` | repeats the recorded runs |
 
 ## How it works

@@ -100,7 +100,9 @@ class Data(unittest.TestCase):
                 self.assertIn(run["build"], self.builds)
                 steps = [line.split() for line in (ROOT / run["input"]).read_text(encoding="utf-8").splitlines()
                          if line.strip() and not line.startswith("#")]
-                frames = [int(frame) for frame, _ in steps]
+                # The frame, the buttons and, if it is not the usual time, for how many frames they are held.
+                frames = [int(frame) for frame, _, *held in steps if all(int(n) > 0 for n in held)]
+                self.assertEqual(len(frames), len(steps))
                 self.assertEqual(frames, sorted(set(frames)))
                 log = [line for line in (ROOT / run["log"]).read_text(encoding="utf-8").splitlines() if line[0].isdigit()]
                 self.assertGreater(len(log), 10)

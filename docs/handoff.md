@@ -1,14 +1,16 @@
 # Handoff
 
-State of 22 December 2026. The rules for working here are in [AGENTS.md](../AGENTS.md).
+State of 23 December 2026. The rules for working here are in [AGENTS.md](../AGENTS.md).
 
 ## What there is
 
 - **All thirteen builds** are described ([builds.md](builds.md)) and build with `tools/build.py`. Eleven run into the game.
 - **Capture the Flag** is known completely, and twelve statements about it can be asked of the running game (`tools/witness.py`; [ctf.md](ctf.md)).
 - **The levels** are the PC game's, all 98, and the arenas' records decode completely (`tools/ua_levels.py`).
-- **Three recorded runs** with their logs (`data/runs.json`, `tools/check_runs.py`).
+- **Pictures, sounds, films and models** are read and compared with the PC game's (`tools/ua_assets.py`; [formats.md](formats.md#pictures)). What only the PlayStation has is in [new-on-psx.md](new-on-psx.md).
+- **Five recorded runs** with their logs (`data/runs.json`, `tools/check_runs.py`).
 - **The PC version** of all this is in [OpenNeoUA-CTF](https://github.com/CodaLilitari/OpenNeoUA-CTF).
+- **Hidden Palace**, the prototype wiki, has the findings on its pages about the thirteen builds, most of them on [the one for 14 May](https://hiddenpalace.org/Urban_Assault_(May_14,_1999_prototype)). When something turns out wrong here, correct it there too.
 
 The research began with Coda's, in [OpenNeoUA-CTF/docs/psx-prototypes](https://github.com/CodaLilitari/OpenNeoUA-CTF/tree/main/docs/psx-prototypes). It has the inventory of the discs, the first run of the mode and a list of open questions; [ctf.md](ctf.md) answers most of them.
 

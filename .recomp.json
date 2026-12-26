@@ -1,0 +1,39 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Urban Assault",
+  "wikidata": "Q3294047",
+  "system": "PS1",
+  "type": "recomp",
+  "original": {
+    "revision": "Climax prototypes, Dec 1998 to Jun 1999"
+  },
+  "project": "OpenUrbanAssaultPSX",
+  "status": "in-progress",
+  "targets": [
+    "Linux",
+    "Windows"
+  ],
+  "toolchain": "psyq-recomp",
+  "approach": "psyq-recomp translates the PlayStation MIPS program and its libraries to C. An SDL3 player runs the resulting build.",
+  "maintainers": [
+    {
+      "name": "Andrei Kiralv",
+      "link": "https://github.com/CodaLilitari"
+    }
+  ],
+  "links": [
+    {
+      "label": "Building and running",
+      "url": "https://github.com/CodaLilitari/OpenUrbanAssaultPSX/blob/main/docs/running.md"
+    },
+    {
+      "label": "Capture the Flag",
+      "url": "https://github.com/CodaLilitari/OpenUrbanAssaultPSX/blob/main/docs/ctf.md"
+    },
+    {
+      "label": "Prototype inventory",
+      "url": "https://github.com/CodaLilitari/OpenUrbanAssaultPSX/blob/main/data/builds.json"
+    }
+  ],
+  "notes": "Bring one of the thirteen prototype discs for the cancelled PlayStation version. All thirteen compile and eleven reach gameplay. The 14 May 1999 build includes Capture the Flag. The 15 June build checks for a memory card. Menu tests used Linux and the Windows build under Wine."
+}

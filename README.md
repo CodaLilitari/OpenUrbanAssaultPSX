@@ -46,7 +46,7 @@ The translated code never leaves your machine: this repository has tools, addres
 
 ## Pages
 
-[Capture the Flag](docs/ctf.md) · [What is new on the PlayStation](docs/new-on-psx.md) · [The builds](docs/builds.md) · [File formats](docs/formats.md) · [Building and running](docs/running.md) · [Screenshots](docs/screenshots/README.md) · [Roadmap](docs/roadmap.md) · [Handoff](docs/handoff.md) · [Rules for contributors](AGENTS.md)
+[Capture the Flag](docs/ctf.md) · [What is new on the PlayStation](docs/new-on-psx.md) · [The builds](docs/builds.md) · [File formats](docs/formats.md) · [Building and running](docs/running.md) · [Screenshots](docs/screenshots/README.md) · [Roadmap](docs/roadmap.md) · [Handoff](docs/handoff.md) · [Rules for contributors](AGENTS.md) · [recomp.board manifest](.recomp.json)
 
 ## Credits
 
